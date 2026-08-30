@@ -17,9 +17,11 @@
 
 ## 界面预览
 
-![卡密生成器界面](images/卡密生成器UI.jpg)
+<p align="center">
+  <img src="images/卡密生成器UI.jpg" width="400" alt="卡密生成器">
+  <img src="images/卡密界面UI.jpg" width="400" alt="验证界面">
+</p>
 
-![验证界面](images/卡密界面UI.jpg)
 
 
 ### 7 种卡类型
