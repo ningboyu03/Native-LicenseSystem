@@ -1,0 +1,29 @@
+# ===== 构建产物 =====
+*.apk
+*.dex
+*.jar
+*.class
+
+# ===== Java =====
+out/
+build/
+*.log
+
+# ===== Android =====
+.gradle/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 临时文件 =====
+*.tmp
+*.bak
+*.swp

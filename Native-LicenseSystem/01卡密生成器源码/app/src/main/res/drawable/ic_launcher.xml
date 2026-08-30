@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 背景 -->
+    <path
+        android:fillColor="#3C82DC"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- 卡片形状 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,32h52a4,4 0,0 1,4 4v36a4,4 0,0 1,-4 4h-52a4,4 0,0 1,-4 -4v-36a4,4 0,0 1,4 -4z" />
+
+    <!-- 卡密数字条 -->
+    <path
+        android:fillColor="#3C82DC"
+        android:pathData="M34,44h40v6h-40z" />
+    <path
+        android:fillColor="#5A9EE8"
+        android:pathData="M34,56h28v4h-28z" />
+
+    <!-- 钥匙图标 -->
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M74,62m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M78,62l12,0l0,3l-3,0l0,3l-3,0l0,-3l-6,0z" />
+
+</vector>
